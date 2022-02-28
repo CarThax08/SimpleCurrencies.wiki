@@ -5,8 +5,9 @@ Once you have done that, start the server. The plugin will generate all the conf
   
 Once you are done editing the config (if you have) do /sc reload
 
-# Default Config
+# Default Configs
 
+## config.yml
 ```yaml # SimpleCurrencies
 # Made by CarThax08
 # https://www.github.com/carthax08/SimpleCurrencies
@@ -19,7 +20,25 @@ currencies:
   - tokens
   - money
 ```
-
+## prices.yml
+```yaml
+prices:
+  coal:
+    price: 0.5
+    currency: money
+  iron_ore:
+    price: 3.0
+    currency: money
+  gold_ore:
+    price: 5.0
+    currency: money
+  diamond:
+    price: 10.0
+    currency: money
+  emerald:
+    price: 20.0
+    currency: money
+```
 # Permissions
 
 * simplecurrencies.admin - /simplecurrencies
