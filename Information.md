@@ -13,5 +13,6 @@ To get started using SimpleCurrencies, simply put the plugin jar file into your 
 
 currencies:
   - tokens
-  - money```
+  - money
+```
 
