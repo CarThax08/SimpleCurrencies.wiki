@@ -3,7 +3,7 @@ To get started using SimpleCurrencies, simply put the plugin jar file into your 
 
 #Default Config
 
-`# SimpleCurrencies
+```yaml # SimpleCurrencies
 # Made by CarThax08
 # https://www.github.com/carthax08/SimpleCurrencies
 # the currencies tab can be edited to your liking, but a few default values are set.
@@ -13,5 +13,5 @@ To get started using SimpleCurrencies, simply put the plugin jar file into your 
 
 currencies:
   - tokens
-  - money`
+  - money```
 
