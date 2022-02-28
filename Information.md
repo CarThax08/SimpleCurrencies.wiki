@@ -18,7 +18,6 @@ currencies:
 
 # Commands
 
-* SimpleCurrencies only has a few commands. They are as follows:
 * /simplecurrencies [set, add, remove, clear, reload] [currency] [player] [amount]
 * /getcurrency [currency] [player]
 * /sendcurrency [currency] [player] [amount]
