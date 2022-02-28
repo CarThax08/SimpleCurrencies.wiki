@@ -1,0 +1,1 @@
+Some basic information about the plugin.
