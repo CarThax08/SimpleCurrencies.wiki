@@ -1,7 +1,7 @@
 # Getting Started 
 To get started using SimpleCurrencies, simply put the plugin jar file into your plugins folder. There are no other required plugins, but there are placeholders through PlaceholderAPI.
 
-#Default Config
+# Default Config
 
 ```yaml # SimpleCurrencies
 # Made by CarThax08
@@ -15,4 +15,13 @@ currencies:
   - tokens
   - money
 ```
+
+# Commands
+
+* SimpleCurrencies only has a few commands. They are as follows:
+* /simplecurrencies [set, add, remove, clear, reload] [currency] [player] [amount]
+* /getcurrency [currency] [player]
+* /sendcurrency [currency] [player] [amount]
+* /balance [currency]
+* /sell (all)
 
