@@ -16,6 +16,11 @@ currencies:
   - money
 ```
 
+# Permissions
+
+* simplecurrencies.admin - /simplecurrencies
+* simplecurrencies.getotherbalances - /getcurrency
+
 # Commands
 
 * /simplecurrencies [set, add, remove, clear, reload] [currency] [player] [amount]
